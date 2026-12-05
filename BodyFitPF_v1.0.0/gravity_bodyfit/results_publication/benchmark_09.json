@@ -1,0 +1,43 @@
+{
+  "group": "terrain",
+  "method": "voxel",
+  "n": 64,
+  "fractions": 4,
+  "cells": 233295,
+  "source_geometry_bytes": 13064520,
+  "candidate_cells": 262144,
+  "active_cells": 233295,
+  "fraction_samples_per_axis": 4,
+  "signed_mass_kg": 53186031892.91718,
+  "observations": 49,
+  "setup_seconds": 4.894984700251371,
+  "evaluation_seconds": [
+    19.109806299675256,
+    18.834095899946988,
+    20.427525100298226
+  ],
+  "median_seconds": 19.109806299675256,
+  "min_seconds": 18.834095899946988,
+  "max_seconds": 20.427525100298226,
+  "baseline_memory": {
+    "peak_rss_mb": 71.806976,
+    "current_rss_mb": 71.806976
+  },
+  "peak_rss_mb": 168.640512,
+  "current_rss_mb": 90.390528,
+  "total_setup_plus_median_seconds": 24.004790999926627,
+  "errors": {
+    "potential_m2_s2": {
+      "relative_l2": 4.8781270497766614e-05,
+      "max_absolute": 7.818323659505161e-07
+    },
+    "gravity_mGal": {
+      "relative_l2": 0.00017608130714244846,
+      "max_absolute": 0.0009585403582961227
+    },
+    "gradient_E": {
+      "relative_l2": 0.0018272198588697847,
+      "max_absolute": 0.6710260844633495
+    }
+  }
+}

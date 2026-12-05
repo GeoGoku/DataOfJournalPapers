@@ -1,0 +1,6 @@
+{
+  "cpu": "Intel(R) Core(TM) Ultra 7 258V",
+  "logical_processors": 8,
+  "total_physical_memory_bytes": 33810075648,
+  "source": "Windows registry and GlobalMemoryStatusEx; recorded after timing campaign"
+}

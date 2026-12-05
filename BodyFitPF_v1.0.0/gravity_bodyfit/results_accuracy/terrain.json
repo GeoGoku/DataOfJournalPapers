@@ -1,0 +1,1332 @@
+{
+  "bodyfit": [
+    {
+      "layers_per_geologic_block": 1,
+      "growth": 1.0,
+      "order": 3,
+      "cells": 1152,
+      "quadrature_points": 31104,
+      "seconds": 0.39851799979805946,
+      "quality": {
+        "cells": 1152,
+        "min_sampled_jacobian_m3": 988.2232376990424,
+        "min_sampled_scaled_jacobian": 0.0659455082330023,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 1.2547403693556904e-05,
+          "max_absolute": 3.943563981461534e-07,
+          "relative_peak": 3.3344553739333966e-05,
+          "component_relative_l2": [
+            1.2547403693556904e-05
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0007869168243091631,
+          "max_absolute": 0.003446860853804967,
+          "relative_peak": 0.0011696347869085558,
+          "component_relative_l2": [
+            0.0010424442293631118,
+            0.0011695862434050524,
+            0.0005965457616783886
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.023345621595082473,
+          "max_absolute": 3.957536026091077,
+          "relative_peak": 0.027625116451939564,
+          "component_relative_l2": [
+            0.024180205255119623,
+            0.02598777655626015,
+            0.02369942008229798,
+            0.02598777655626015,
+            0.024801902182786995,
+            0.026700075190237354,
+            0.023699420082297928,
+            0.026700075190237395,
+            0.01893911112870235
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 1,
+      "growth": 1.0,
+      "order": 5,
+      "cells": 1152,
+      "quadrature_points": 144000,
+      "seconds": 1.6474661002866924,
+      "quality": {
+        "cells": 1152,
+        "min_sampled_jacobian_m3": 988.2232376990424,
+        "min_sampled_scaled_jacobian": 0.0659455082330023,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 6.150831689853996e-07,
+          "max_absolute": 1.857214544653818e-08,
+          "relative_peak": 1.5703559136050988e-06,
+          "component_relative_l2": [
+            6.150831689853997e-07
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 5.110743788500283e-05,
+          "max_absolute": 0.00030198662279823374,
+          "relative_peak": 0.00010247412767357169,
+          "component_relative_l2": [
+            5.4846668208003506e-05,
+            5.918325499504352e-05,
+            4.830115797146861e-05
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.002271572258906189,
+          "max_absolute": 0.513286905457818,
+          "relative_peak": 0.0035829390921637036,
+          "component_relative_l2": [
+            0.0027356863957955445,
+            0.0037478270988201066,
+            0.0018085905874768969,
+            0.003747827098820192,
+            0.0026835745870115724,
+            0.0019602557762768516,
+            0.0018085905874770268,
+            0.0019602557762768294,
+            0.0022833809584303436
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 1,
+      "growth": 1.0,
+      "order": 7,
+      "cells": 1152,
+      "quadrature_points": 395136,
+      "seconds": 13.315620000008494,
+      "quality": {
+        "cells": 1152,
+        "min_sampled_jacobian_m3": 988.2232376990424,
+        "min_sampled_scaled_jacobian": 0.0659455082330023,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 4.099612190580783e-08,
+          "max_absolute": 1.2518003803668742e-09,
+          "relative_peak": 1.0584518280997256e-07,
+          "component_relative_l2": [
+            4.099612190580783e-08
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 4.335571580969391e-06,
+          "max_absolute": 2.6919962903271255e-05,
+          "relative_peak": 9.134840775250944e-06,
+          "component_relative_l2": [
+            5.627970196985678e-06,
+            4.55012643222117e-06,
+            3.951724798873803e-06
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.0002540992634932933,
+          "max_absolute": 0.05784668201707177,
+          "relative_peak": 0.00040379198484727824,
+          "component_relative_l2": [
+            0.00024099486292959664,
+            0.00043079891332061123,
+            0.00026667524302123445,
+            0.0004307989133206103,
+            0.00029284410266155786,
+            0.00022304709522378313,
+            0.0002666752430212001,
+            0.00022304709522377234,
+            0.00022461282870949503
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 1,
+      "growth": 1.0,
+      "order": 9,
+      "cells": 1152,
+      "quadrature_points": 839808,
+      "seconds": 19.938949100207537,
+      "quality": {
+        "cells": 1152,
+        "min_sampled_jacobian_m3": 988.2232376990424,
+        "min_sampled_scaled_jacobian": 0.0659455082330023,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 2.3664582746291844e-09,
+          "max_absolute": 1.0275739287246566e-10,
+          "relative_peak": 8.68858581946962e-09,
+          "component_relative_l2": [
+            2.3664582746291844e-09
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 4.05328923580173e-07,
+          "max_absolute": 2.4243586298489106e-06,
+          "relative_peak": 8.226656977704895e-07,
+          "component_relative_l2": [
+            6.222734085186736e-07,
+            5.958536892512053e-07,
+            2.736517360947874e-07
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 2.997952290613532e-05,
+          "max_absolute": 0.006055779202917222,
+          "relative_peak": 4.227165705755019e-05,
+          "component_relative_l2": [
+            2.8041327993316655e-05,
+            4.4300479235189916e-05,
+            3.5205643535566056e-05,
+            4.430047923517904e-05,
+            2.598401328253418e-05,
+            3.479458467665474e-05,
+            3.5205643535310306e-05,
+            3.4794584676745196e-05,
+            1.8691371727526928e-05
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 1,
+      "growth": 1.0,
+      "order": 11,
+      "cells": 1152,
+      "quadrature_points": 1533312,
+      "seconds": 36.75134909991175,
+      "quality": {
+        "cells": 1152,
+        "min_sampled_jacobian_m3": 988.2232376990424,
+        "min_sampled_scaled_jacobian": 0.0659455082330023,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 2.2111655591422102e-10,
+          "max_absolute": 8.672170620505071e-12,
+          "relative_peak": 7.33269856027376e-10,
+          "component_relative_l2": [
+            2.2111655591422102e-10
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 4.000603848526846e-08,
+          "max_absolute": 2.9193848805064704e-07,
+          "relative_peak": 9.90644606046651e-08,
+          "component_relative_l2": [
+            5.080091724159668e-08,
+            5.611155555469573e-08,
+            3.244963139748888e-08
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 3.551451562647739e-06,
+          "max_absolute": 0.0010015593457310956,
+          "relative_peak": 6.991267641517402e-06,
+          "component_relative_l2": [
+            4.361123571800522e-06,
+            5.938168203299661e-06,
+            3.3347062801680326e-06,
+            5.938168203355473e-06,
+            3.7599904917640334e-06,
+            3.604765722510465e-06,
+            3.3347062800617897e-06,
+            3.604765722653481e-06,
+            2.8746940366634324e-06
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 1.0,
+      "order": 3,
+      "cells": 2304,
+      "quadrature_points": 62208,
+      "seconds": 0.9217273001559079,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 494.11161884951724,
+        "min_sampled_scaled_jacobian": 0.034165248691427744,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 1.1853419546144362e-05,
+          "max_absolute": 3.8713730652825684e-07,
+          "relative_peak": 3.2734148051652144e-05,
+          "component_relative_l2": [
+            1.1853419546144363e-05
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0006934652110956889,
+          "max_absolute": 0.003718602493422818,
+          "relative_peak": 0.0012618457835891286,
+          "component_relative_l2": [
+            0.0008928341430942837,
+            0.0009902489040867727,
+            0.0005515395288912808
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.01995948083637986,
+          "max_absolute": 3.993549655284511,
+          "relative_peak": 0.02787650537013679,
+          "component_relative_l2": [
+            0.02134970641807111,
+            0.0209022914237722,
+            0.019732112306966983,
+            0.020902291423772205,
+            0.021852029301821313,
+            0.02228416612574239,
+            0.019732112306966944,
+            0.022284166125742366,
+            0.01701968350175386
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 1.0,
+      "order": 5,
+      "cells": 2304,
+      "quadrature_points": 288000,
+      "seconds": 3.8152033002115786,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 494.11161884951724,
+        "min_sampled_scaled_jacobian": 0.034165248691427744,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 4.6010944848454304e-07,
+          "max_absolute": 1.559661833884507e-08,
+          "relative_peak": 1.3187621166951612e-06,
+          "component_relative_l2": [
+            4.6010944848454294e-07
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 3.804890811406476e-05,
+          "max_absolute": 0.0002475833412409756,
+          "relative_peak": 8.401328073769758e-05,
+          "component_relative_l2": [
+            4.0714425003640405e-05,
+            4.523500415928472e-05,
+            3.5670115006596466e-05
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.0016866968082229767,
+          "max_absolute": 0.41125262653004313,
+          "relative_peak": 0.002870700765364807,
+          "component_relative_l2": [
+            0.002037932460011292,
+            0.002668132345565287,
+            0.0013432292305235562,
+            0.002668132345565365,
+            0.002036840670043669,
+            0.0014954579296226002,
+            0.0013432292305236146,
+            0.0014954579296225943,
+            0.0016782765265823242
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 1.0,
+      "order": 7,
+      "cells": 2304,
+      "quadrature_points": 790272,
+      "seconds": 20.60432789986953,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 494.11161884951724,
+        "min_sampled_scaled_jacobian": 0.034165248691427744,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 2.733883467202621e-08,
+          "max_absolute": 9.7154403445876e-10,
+          "relative_peak": 8.214828621883599e-08,
+          "component_relative_l2": [
+            2.7338834672026217e-08
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 3.146855510674144e-06,
+          "max_absolute": 2.1353465558426876e-05,
+          "relative_peak": 7.2459426700150166e-06,
+          "component_relative_l2": [
+            4.381129190040671e-06,
+            3.6198518889830785e-06,
+            2.6851676040710707e-06
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.00018696691486591886,
+          "max_absolute": 0.04603781335873691,
+          "relative_peak": 0.0003213615610428046,
+          "component_relative_l2": [
+            0.0001688004263714918,
+            0.00028760227924660184,
+            0.00020828109822504598,
+            0.0002876022792466193,
+            0.0002199710657021292,
+            0.0001725000097814308,
+            0.00020828109822501714,
+            0.0001725000097814415,
+            0.00015560325426192855
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 2.0,
+      "order": 3,
+      "cells": 2304,
+      "quadrature_points": 62208,
+      "seconds": 0.45309449965134263,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 329.40774589967486,
+        "min_sampled_scaled_jacobian": 0.0231751270588957,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 9.995899665367978e-06,
+          "max_absolute": 3.3146270378772713e-07,
+          "relative_peak": 2.8026617524127545e-05,
+          "component_relative_l2": [
+            9.995899665367978e-06
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0006153763163342726,
+          "max_absolute": 0.003108686424245999,
+          "relative_peak": 0.0010548809301004134,
+          "component_relative_l2": [
+            0.0008367927551679083,
+            0.0009097878426979818,
+            0.00046031067231059236
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.01758414325790662,
+          "max_absolute": 3.3104162610117385,
+          "relative_peak": 0.02310797276687609,
+          "component_relative_l2": [
+            0.018926931210905575,
+            0.017222463454238987,
+            0.018068971643845293,
+            0.017222463454239,
+            0.01870396944773474,
+            0.02004172813360369,
+            0.01806897164384525,
+            0.02004172813360365,
+            0.014297277115900594
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 2.0,
+      "order": 5,
+      "cells": 2304,
+      "quadrature_points": 288000,
+      "seconds": 2.5303330002352595,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 329.40774589967486,
+        "min_sampled_scaled_jacobian": 0.0231751270588957,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 3.908143295825007e-07,
+          "max_absolute": 1.3846483149296263e-08,
+          "relative_peak": 1.1707805519143061e-06,
+          "component_relative_l2": [
+            3.9081432958250066e-07
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 3.1869967906142614e-05,
+          "max_absolute": 0.00021277589063095625,
+          "relative_peak": 7.220195245847844e-05,
+          "component_relative_l2": [
+            3.495879768569527e-05,
+            3.800142012718759e-05,
+            2.9632861900425515e-05
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.0014043060478420607,
+          "max_absolute": 0.344256426956818,
+          "relative_peak": 0.002403041645436145,
+          "component_relative_l2": [
+            0.0016908330793964012,
+            0.0021509500708248083,
+            0.001155599762153927,
+            0.0021509500708248833,
+            0.0017365054783964689,
+            0.001243841766990051,
+            0.0011555997621539593,
+            0.001243841766990045,
+            0.001379184391928751
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 2.0,
+      "order": 7,
+      "cells": 2304,
+      "quadrature_points": 790272,
+      "seconds": 18.0813776999712,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 329.40774589967486,
+        "min_sampled_scaled_jacobian": 0.0231751270588957,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 2.17566973272894e-08,
+          "max_absolute": 7.812125321637886e-10,
+          "relative_peak": 6.605492742867192e-08,
+          "component_relative_l2": [
+            2.1756697327289395e-08
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 2.567084524409695e-06,
+          "max_absolute": 1.7228355432719056e-05,
+          "relative_peak": 5.846155296083038e-06,
+          "component_relative_l2": [
+            3.633073650024765e-06,
+            3.0825554431174955e-06,
+            2.129861021006992e-06
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.00015244524176678064,
+          "max_absolute": 0.03725280215140003,
+          "relative_peak": 0.0002600388198133378,
+          "component_relative_l2": [
+            0.0001377981538198911,
+            0.00022463397399774172,
+            0.00017153896044406184,
+            0.00022463397399776795,
+            0.00017941373395937135,
+            0.00014517375036150577,
+            0.0001715389604440334,
+            0.00014517375036152702,
+            0.00012361631862940143
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 4.0,
+      "order": 3,
+      "cells": 2304,
+      "quadrature_points": 62208,
+      "seconds": 0.41184330033138394,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 197.6446475398069,
+        "min_sampled_scaled_jacobian": 0.014017542569437583,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 8.078885381256025e-06,
+          "max_absolute": 2.481572846987218e-07,
+          "relative_peak": 2.0982780942169527e-05,
+          "component_relative_l2": [
+            8.078885381256025e-06
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0005481878955877401,
+          "max_absolute": 0.002359605999510239,
+          "relative_peak": 0.0008006929718032272,
+          "component_relative_l2": [
+            0.0008024017542187707,
+            0.0008536142563077897,
+            0.0003654700401040853
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.015608782505112991,
+          "max_absolute": 2.5528395133522785,
+          "relative_peak": 0.017819797059213542,
+          "component_relative_l2": [
+            0.016646454346335996,
+            0.014149800380858373,
+            0.017025224041828952,
+            0.014149800380858406,
+            0.015948257979495686,
+            0.018387034935882757,
+            0.01702522404182892,
+            0.018387034935882708,
+            0.011480144764520497
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 4.0,
+      "order": 5,
+      "cells": 2304,
+      "quadrature_points": 288000,
+      "seconds": 2.883892500307411,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 197.6446475398069,
+        "min_sampled_scaled_jacobian": 0.014017542569437583,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 3.1542530715184e-07,
+          "max_absolute": 1.1090784790557251e-08,
+          "relative_peak": 9.37774234673543e-07,
+          "component_relative_l2": [
+            3.1542530715184e-07
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 2.564460130221273e-05,
+          "max_absolute": 0.00016684171528202896,
+          "relative_peak": 5.661495557209274e-05,
+          "component_relative_l2": [
+            2.926374182706997e-05,
+            3.0961692912253485e-05,
+            2.3440305821821327e-05
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.0011204321135598594,
+          "max_absolute": 0.2655854338157866,
+          "relative_peak": 0.0018538879971603688,
+          "component_relative_l2": [
+            0.0013694852813154839,
+            0.0016415005748919517,
+            0.0009588754534607357,
+            0.001641500574892036,
+            0.0014144157828854765,
+            0.0009858359414446074,
+            0.0009588754534607592,
+            0.0009858359414445972,
+            0.0010804162449574582
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 2,
+      "growth": 4.0,
+      "order": 7,
+      "cells": 2304,
+      "quadrature_points": 790272,
+      "seconds": 18.830200199969113,
+      "quality": {
+        "cells": 2304,
+        "min_sampled_jacobian_m3": 197.6446475398069,
+        "min_sampled_scaled_jacobian": 0.014017542569437583,
+        "volume_m3": 193011600.2148958,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 1.689118305740101e-08,
+          "max_absolute": 5.678582656182263e-10,
+          "relative_peak": 4.8014893490366e-08,
+          "component_relative_l2": [
+            1.689118305740101e-08
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 1.9483220496816293e-06,
+          "max_absolute": 1.2107777618730609e-05,
+          "relative_peak": 4.108572552149058e-06,
+          "component_relative_l2": [
+            2.745148730935859e-06,
+            2.3170053372923553e-06,
+            1.6279785495457697e-06
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.00011493402203064273,
+          "max_absolute": 0.027502552129913482,
+          "relative_peak": 0.00019197834215670475,
+          "component_relative_l2": [
+            0.00010753012612289518,
+            0.00016807131335687267,
+            0.0001283203211461334,
+            0.00016807131335690566,
+            0.0001344614146967811,
+            0.00010950980199223331,
+            0.00012832032114611203,
+            0.00010950980199226124,
+            9.373636632218351e-05
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 4,
+      "growth": 1.0,
+      "order": 3,
+      "cells": 4608,
+      "quadrature_points": 124416,
+      "seconds": 1.4518335000611842,
+      "quality": {
+        "cells": 4608,
+        "min_sampled_jacobian_m3": 247.0558094247507,
+        "min_sampled_scaled_jacobian": 0.017340194288626893,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 8.544931541305807e-06,
+          "max_absolute": 2.877227208882005e-07,
+          "relative_peak": 2.4328211165800173e-05,
+          "component_relative_l2": [
+            8.544931541305807e-06
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0005629628097841663,
+          "max_absolute": 0.002618947248067771,
+          "relative_peak": 0.0008886961024368119,
+          "component_relative_l2": [
+            0.0008074553809164879,
+            0.0008664012258567628,
+            0.00038800862492031267
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.01607915179892822,
+          "max_absolute": 2.7634400967414336,
+          "relative_peak": 0.019289869751569603,
+          "component_relative_l2": [
+            0.017193086090439964,
+            0.01469386916690742,
+            0.017220937652480943,
+            0.01469386916690745,
+            0.016596571538556707,
+            0.01880700588402415,
+            0.01722093765248091,
+            0.0188070058840241,
+            0.012232412876301101
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 4,
+      "growth": 1.0,
+      "order": 5,
+      "cells": 4608,
+      "quadrature_points": 576000,
+      "seconds": 5.67467279965058,
+      "quality": {
+        "cells": 4608,
+        "min_sampled_jacobian_m3": 247.0558094247507,
+        "min_sampled_scaled_jacobian": 0.017340194288626893,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 3.4275567309375237e-07,
+          "max_absolute": 1.231437546725389e-08,
+          "relative_peak": 1.0412341639807837e-06,
+          "component_relative_l2": [
+            3.4275567309375237e-07
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 2.7829616829470287e-05,
+          "max_absolute": 0.00018606544681465387,
+          "relative_peak": 6.313820849363967e-05,
+          "component_relative_l2": [
+            3.120186589798433e-05,
+            3.3262876905919305e-05,
+            2.5680316542405485e-05
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.0012227352786066525,
+          "max_absolute": 0.29724038904906536,
+          "relative_peak": 0.0020748517025657217,
+          "component_relative_l2": [
+            0.001480112918516799,
+            0.0018240054288610693,
+            0.0010305045990752987,
+            0.0018240054288611472,
+            0.0015378825179602799,
+            0.001076136778780237,
+            0.0010305045990753232,
+            0.001076136778780228,
+            0.0011891802953220313
+          ]
+        }
+      }
+    },
+    {
+      "layers_per_geologic_block": 4,
+      "growth": 1.0,
+      "order": 7,
+      "cells": 4608,
+      "quadrature_points": 1580544,
+      "seconds": 30.227459900081158,
+      "quality": {
+        "cells": 4608,
+        "min_sampled_jacobian_m3": 247.0558094247507,
+        "min_sampled_scaled_jacobian": 0.017340194288626893,
+        "volume_m3": 193011600.21489584,
+        "validity_check": "5x5x5 samples per cell; not a global injectivity proof"
+      },
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 1.8680270282857695e-08,
+          "max_absolute": 6.423082656026313e-10,
+          "relative_peak": 5.430996575759307e-08,
+          "component_relative_l2": [
+            1.8680270282857695e-08
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 2.1922067109284285e-06,
+          "max_absolute": 1.4238976999481068e-05,
+          "relative_peak": 4.831759544397964e-06,
+          "component_relative_l2": [
+            3.1049927122716585e-06,
+            2.6433687140946273e-06,
+            1.814461047384137e-06
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.00012986623542298004,
+          "max_absolute": 0.03136790879458928,
+          "relative_peak": 0.00021896001137865722,
+          "component_relative_l2": [
+            0.00011918568023841623,
+            0.00018918044838679113,
+            0.00014587534044735944,
+            0.0001891804483868216,
+            0.00015242932316226798,
+            0.0001245350728572014,
+            0.00014587534044733347,
+            0.00012453507285722766,
+            0.00010497060381381796
+          ]
+        }
+      }
+    }
+  ],
+  "voxel": [
+    {
+      "n": 12,
+      "setup_seconds": 0.0029358998872339725,
+      "seconds": 0.26178580010309815,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.006222787613896488,
+          "max_absolute": 0.00010939389875885136,
+          "relative_peak": 0.009249731342175152,
+          "component_relative_l2": [
+            0.006222787613896489
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.030445291107293014,
+          "max_absolute": 0.11278406834500165,
+          "relative_peak": 0.03827139398440311,
+          "component_relative_l2": [
+            0.03374795662746294,
+            0.03976259840623437,
+            0.02718446096225735
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.23224769031955844,
+          "max_absolute": 36.04625953174214,
+          "relative_peak": 0.25161669044988155,
+          "component_relative_l2": [
+            0.2446728675914667,
+            0.2793524637859269,
+            0.20412121047361656,
+            0.2793524637859269,
+            0.30476560443412654,
+            0.23510019128242704,
+            0.2041212104736165,
+            0.23510019128242718,
+            0.21694869004536177
+          ]
+        }
+      },
+      "candidate_cells": 1728,
+      "active_cells": 1521,
+      "fraction_samples_per_axis": 1,
+      "signed_mass_kg": 52936942062.19894
+    },
+    {
+      "n": 12,
+      "setup_seconds": 0.04847689997404814,
+      "seconds": 0.2878922000527382,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.0006588602737290457,
+          "max_absolute": 1.8716033366217993e-05,
+          "relative_peak": 0.0015825222648872363,
+          "component_relative_l2": [
+            0.0006588602737290457
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.006909659533330385,
+          "max_absolute": 0.027353712452077295,
+          "relative_peak": 0.0092820264559637,
+          "component_relative_l2": [
+            0.006669701834095145,
+            0.008408965048347235,
+            0.006591236383451115
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.0997208433567646,
+          "max_absolute": 27.50162691655771,
+          "relative_peak": 0.19197188381329927,
+          "component_relative_l2": [
+            0.1225193802500568,
+            0.04877956633240289,
+            0.09749706635110168,
+            0.04877956633240287,
+            0.14437395355545266,
+            0.062174080920607194,
+            0.09749706635110149,
+            0.06217408092060709,
+            0.10832740410403406
+          ]
+        }
+      },
+      "candidate_cells": 1728,
+      "active_cells": 1595,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53164826485.56593
+    },
+    {
+      "n": 24,
+      "setup_seconds": 0.015005100052803755,
+      "seconds": 2.269108399748802,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.0015499350917247737,
+          "max_absolute": 2.895959516665235e-05,
+          "relative_peak": 0.002448660099958402,
+          "component_relative_l2": [
+            0.0015499350917247737
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.008649334987958416,
+          "max_absolute": 0.044485924331270854,
+          "relative_peak": 0.01509555703944301,
+          "component_relative_l2": [
+            0.008176263242865443,
+            0.014635430649824796,
+            0.006795806128142798
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.08054586805293908,
+          "max_absolute": 15.569343754718195,
+          "relative_peak": 0.10867997952988688,
+          "component_relative_l2": [
+            0.07515417491802077,
+            0.092560683550473,
+            0.06337938462321327,
+            0.09256068355047303,
+            0.0832084898544739,
+            0.10907477237423902,
+            0.06337938462321312,
+            0.1090747723742389,
+            0.06370961147622775
+          ]
+        }
+      },
+      "candidate_cells": 13824,
+      "active_cells": 12185,
+      "fraction_samples_per_axis": 1,
+      "signed_mass_kg": 53254349682.10225
+    },
+    {
+      "n": 24,
+      "setup_seconds": 0.31001169979572296,
+      "seconds": 2.0747146997600794,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.00012956546265876514,
+          "max_absolute": 2.6783765427491196e-06,
+          "relative_peak": 0.00022646842040273022,
+          "component_relative_l2": [
+            0.00012956546265876516
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0014628170494275722,
+          "max_absolute": 0.007568175912967934,
+          "relative_peak": 0.002568134368255407,
+          "component_relative_l2": [
+            0.001393083525928157,
+            0.0023242443871306457,
+            0.0012134914871379633
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.016464988621592673,
+          "max_absolute": 3.344427485393112,
+          "relative_peak": 0.023345384132941786,
+          "component_relative_l2": [
+            0.014453231397752049,
+            0.013531145142064311,
+            0.013341417985995576,
+            0.013531145142064268,
+            0.02170752056875488,
+            0.019957144175055928,
+            0.013341417985995425,
+            0.01995714417505581,
+            0.01484326585064145
+          ]
+        }
+      },
+      "candidate_cells": 13824,
+      "active_cells": 12490,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53183848185.9794
+    },
+    {
+      "n": 36,
+      "setup_seconds": 0.04391740029677749,
+      "seconds": 4.428550899960101,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.0014847478388932973,
+          "max_absolute": 2.8630279667374303e-05,
+          "relative_peak": 0.002420815037942183,
+          "component_relative_l2": [
+            0.0014847478388932973
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.004832687070325828,
+          "max_absolute": 0.02367957428058398,
+          "relative_peak": 0.008035268898998991,
+          "component_relative_l2": [
+            0.004477781914812292,
+            0.005623666791056424,
+            0.004718527009838429
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.0437581907462158,
+          "max_absolute": 6.869085028626742,
+          "relative_peak": 0.047948843063727375,
+          "component_relative_l2": [
+            0.035721119650456816,
+            0.05294798931534375,
+            0.027695570754748225,
+            0.0529479893153437,
+            0.06759829835117431,
+            0.04524347373317028,
+            0.02769557075474826,
+            0.04524347373317031,
+            0.044989764359609385
+          ]
+        }
+      },
+      "candidate_cells": 46656,
+      "active_cells": 41133,
+      "fraction_samples_per_axis": 1,
+      "signed_mass_kg": 53107961651.325005
+    },
+    {
+      "n": 36,
+      "setup_seconds": 0.8611081996932626,
+      "seconds": 6.064637000206858,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 5.76756709020393e-05,
+          "max_absolute": 1.1645022871993593e-06,
+          "relative_peak": 9.846374821768591e-05,
+          "component_relative_l2": [
+            5.76756709020393e-05
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0005677843392713602,
+          "max_absolute": 0.0024427055552693755,
+          "relative_peak": 0.0008288914211503306,
+          "component_relative_l2": [
+            0.000556790955149243,
+            0.0007713843859004301,
+            0.0005154512304453722
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 0.006446748424529316,
+          "max_absolute": 1.463540976509691,
+          "relative_peak": 0.010216076276177178,
+          "component_relative_l2": [
+            0.00553378677457272,
+            0.007303472559909966,
+            0.005004568139744847,
+            0.00730347255991,
+            0.008489450361332786,
+            0.007500205604331556,
+            0.005004568139744598,
+            0.007500205604331647,
+            0.006004051032650825
+          ]
+        }
+      },
+      "candidate_cells": 46656,
+      "active_cells": 41809,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53186456054.418304
+    }
+  ],
+  "external_comparison": [
+    {
+      "region": 0,
+      "comparison": {
+        "potential_m2_s2": {
+          "relative_l2": 7.072672437511353e-16,
+          "max_absolute": 5.204170427930421e-18,
+          "relative_peak": 9.169313225843149e-16,
+          "component_relative_l2": [
+            7.072672437511353e-16
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 3.827101488331583e-15,
+          "max_absolute": 7.549516567451064e-15,
+          "relative_peak": 5.144158326333307e-15,
+          "component_relative_l2": [
+            1.4276633848603783e-15,
+            3.431947911120074e-15,
+            4.12323946207502e-15
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 7.264806537510137e-15,
+          "max_absolute": 8.526512829121202e-13,
+          "relative_peak": 1.1465418799628278e-14,
+          "component_relative_l2": [
+            3.302368057255826e-15,
+            1.1603005465590917e-14,
+            1.554629839806913e-14,
+            1.1490434583820729e-14,
+            3.7755762455677885e-15,
+            5.532453269621613e-15,
+            1.5276656676902586e-14,
+            5.121948003149897e-15,
+            2.0961491330199076e-15
+          ]
+        }
+      },
+      "software": "ESA/TUM polyhedral-gravity 3.4.1; Tsoulis analytical formulation",
+      "url": "https://github.com/esa/polyhedral-gravity-model",
+      "parallel": false,
+      "evaluation_seconds": 0.004085700027644634,
+      "esa_integrity_verify_passed": true,
+      "esa_integrity_message": null,
+      "orientation": "Unchanged outward faces; own manifold and signed-volume checks passed"
+    },
+    {
+      "region": 1,
+      "comparison": {
+        "potential_m2_s2": {
+          "relative_l2": 2.7104045143541726e-15,
+          "max_absolute": 1.3552527156068805e-18,
+          "relative_peak": 4.205040811991034e-15,
+          "component_relative_l2": [
+            2.7104045143541726e-15
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 1.9453641185796253e-14,
+          "max_absolute": 1.3739009929736312e-15,
+          "relative_peak": 1.934232479965364e-14,
+          "component_relative_l2": [
+            2.3240411622393583e-14,
+            2.1599262189222962e-14,
+            1.8592778477665818e-14
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 2.1257191587006312e-14,
+          "max_absolute": 5.5067062021407764e-14,
+          "relative_peak": 1.691370125862121e-14,
+          "component_relative_l2": [
+            1.0158940056674291e-14,
+            3.6940381061272605e-14,
+            2.940858185044042e-14,
+            3.635609176466291e-14,
+            4.2694162161540054e-15,
+            3.038574206674095e-14,
+            2.9486243173751244e-14,
+            2.7899656266100162e-14,
+            7.229528505029134e-15
+          ]
+        }
+      },
+      "software": "ESA/TUM polyhedral-gravity 3.4.1; Tsoulis analytical formulation",
+      "url": "https://github.com/esa/polyhedral-gravity-model",
+      "parallel": false,
+      "evaluation_seconds": 0.0006041000597178936,
+      "esa_integrity_verify_passed": false,
+      "esa_integrity_message": "The plane unit normals are not all pointing in the specified direction OUTWARDS\nThe actual majority orientation of the polyhedron's normals is OUTWARDS. You can either:\n 1) Fix the ordering of the following faces:\n913212 18 78 93\n2) Or you reconstruct the polyhedron using the integrity_check set to HEAL.",
+      "orientation": "Unchanged outward faces; own manifold and signed-volume checks passed"
+    },
+    {
+      "region": 2,
+      "comparison": {
+        "potential_m2_s2": {
+          "relative_l2": 2.9483461880827877e-15,
+          "max_absolute": 9.324138683375338e-18,
+          "relative_peak": 3.8794926828451615e-15,
+          "component_relative_l2": [
+            2.9483461880827877e-15
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 9.454289813672253e-15,
+          "max_absolute": 6.994405055138486e-15,
+          "relative_peak": 8.677120497623457e-15,
+          "component_relative_l2": [
+            1.2115819241209319e-14,
+            9.973159325127813e-15,
+            8.677075796408826e-15
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 9.075915209667318e-15,
+          "max_absolute": 4.334310688136611e-13,
+          "relative_peak": 9.160072520851426e-15,
+          "component_relative_l2": [
+            4.8614185569595876e-15,
+            1.1277589282763524e-14,
+            1.469192581464434e-14,
+            1.1273889786675725e-14,
+            3.3497778105065534e-15,
+            9.732216470379595e-15,
+            1.43666938096953e-14,
+            9.682532191968684e-15,
+            4.910499722100881e-15
+          ]
+        }
+      },
+      "software": "ESA/TUM polyhedral-gravity 3.4.1; Tsoulis analytical formulation",
+      "url": "https://github.com/esa/polyhedral-gravity-model",
+      "parallel": false,
+      "evaluation_seconds": 0.0003280998207628727,
+      "esa_integrity_verify_passed": false,
+      "esa_integrity_message": "The plane unit normals are not all pointing in the specified direction OUTWARDS\nThe actual majority orientation of the polyhedron's normals is OUTWARDS. You can either:\n 1) Fix the ordering of the following faces:\n91329 93\n2) Or you reconstruct the polyhedron using the integrity_check set to HEAL.",
+      "orientation": "Unchanged outward faces; own manifold and signed-volume checks passed"
+    },
+    {
+      "region": 3,
+      "comparison": {
+        "potential_m2_s2": {
+          "relative_l2": 5.000911594702027e-16,
+          "max_absolute": 3.469446951953614e-18,
+          "relative_peak": 8.707715711036947e-16,
+          "component_relative_l2": [
+            5.000911594702027e-16
+          ]
+        },
+        "gravity_mGal": {
+          "relative_l2": 2.4161012258327067e-15,
+          "max_absolute": 2.6645352591003757e-15,
+          "relative_peak": 3.4190995921361264e-15,
+          "component_relative_l2": [
+            5.1527580882430664e-15,
+            4.03893684494069e-15,
+            1.5732388116261144e-15
+          ]
+        },
+        "gradient_E": {
+          "relative_l2": 7.896130147452056e-15,
+          "max_absolute": 3.3573144264664734e-13,
+          "relative_peak": 1.2467460408205336e-14,
+          "component_relative_l2": [
+            5.101949688816757e-16,
+            2.417558584895928e-14,
+            1.6461222814249555e-14,
+            2.422306700435648e-14,
+            7.589499613480192e-16,
+            4.207181128995099e-15,
+            1.6623983400800137e-14,
+            4.157039941729278e-15,
+            1.6418019558449931e-15
+          ]
+        }
+      },
+      "software": "ESA/TUM polyhedral-gravity 3.4.1; Tsoulis analytical formulation",
+      "url": "https://github.com/esa/polyhedral-gravity-model",
+      "parallel": false,
+      "evaluation_seconds": 0.0006731003522872925,
+      "esa_integrity_verify_passed": false,
+      "esa_integrity_message": "The plane unit normals are not all pointing in the specified direction OUTWARDS\nThe actual majority orientation of the polyhedron's normals is OUTWARDS. You can either:\n 1) Fix the ordering of the following faces:\n91329 19 22 29 53 58 67 93\n2) Or you reconstruct the polyhedron using the integrity_check set to HEAL.",
+      "orientation": "Unchanged outward faces; own manifold and signed-volume checks passed"
+    }
+  ],
+  "geometry": "Fixed piecewise-planar terrain and folded interfaces; same physical model for all refinements",
+  "voxel_method": "Exact rectangular-prism fields, centre assignment and 4x4x4 sampled volume fractions; fractions approximate",
+  "true_signed_mass_kg": 53189318210.844055
+}

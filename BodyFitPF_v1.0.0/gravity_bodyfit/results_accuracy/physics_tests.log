@@ -1,0 +1,19 @@
+test_all_gravity_prism (gravity_bodyfit.test_forward.Physics.test_all_gravity_prism) ... ok
+test_domain_and_geometry_guards (gravity_bodyfit.test_forward.Physics.test_domain_and_geometry_guards) ... ok
+test_exact_total_field (gravity_bodyfit.test_forward.Physics.test_exact_total_field) ... ok
+test_magnetic_potential_field_gradient (gravity_bodyfit.test_forward.Physics.test_magnetic_potential_field_gradient) ... ok
+test_potential_matrix_free_adjoint (gravity_bodyfit.test_forward.Physics.test_potential_matrix_free_adjoint) ... ok
+test_potential_to_gravity_and_tensor (gravity_bodyfit.test_forward.Physics.test_potential_to_gravity_and_tensor) ... ok
+test_rotation_covariance_and_translation (gravity_bodyfit.test_forward.Physics.test_rotation_covariance_and_translation) ... ok
+test_self_demag_and_off_diagonal_blocks (gravity_bodyfit.test_forward.Physics.test_self_demag_and_off_diagonal_blocks) ... ok
+test_shared_geometric_magnetic_operator (gravity_bodyfit.test_forward.Physics.test_shared_geometric_magnetic_operator) ... ok
+test_concave_polyhedron_exact_geometry_and_rotation (gravity_bodyfit.test_accuracy.AccuracyTests.test_concave_polyhedron_exact_geometry_and_rotation) ... ok
+test_ellipsoid_reference_sphere_and_finite_differences (gravity_bodyfit.test_accuracy.AccuracyTests.test_ellipsoid_reference_sphere_and_finite_differences) ... ok
+test_interface_preservation_grading_and_perturbation (gravity_bodyfit.test_accuracy.AccuracyTests.test_interface_preservation_grading_and_perturbation) ... ok
+test_polyhedron_prism_and_derivatives (gravity_bodyfit.test_accuracy.AccuracyTests.test_polyhedron_prism_and_derivatives) ... ok
+test_q2_basis_geometry_and_shared_physical_kernel (gravity_bodyfit.test_accuracy.AccuracyTests.test_q2_basis_geometry_and_shared_physical_kernel) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 24.493s
+
+OK

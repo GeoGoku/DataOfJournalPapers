@@ -1,0 +1,149 @@
+{
+  "receivers": 1681,
+  "grid_shape": [
+    41,
+    41
+  ],
+  "clearance_m": 30,
+  "cells": 1152,
+  "volume_quadrature_order": 11,
+  "voxel_cells": 41809,
+  "voxel_grid_n": 36,
+  "voxel_fraction_samples": 4,
+  "computation": "Direct field evaluation at every receiver, without resampling",
+  "reference": "Independent polyhedral gravity on the unchanged terrain geometry",
+  "benchmark_receivers_unchanged": 49,
+  "errors": {
+    "bodyfit_q11": {
+      "potential_m2_s2": {
+        "relative_l2": 3.545507608956777e-10,
+        "max_absolute": 3.5029947692555297e-11,
+        "relative_peak": 2.9141479105098534e-09,
+        "component_relative_l2": [
+          3.545507608956777e-10
+        ]
+      },
+      "gravity_mGal": {
+        "relative_l2": 6.700151475688415e-08,
+        "max_absolute": 1.1669731532215621e-06,
+        "relative_peak": 3.8398661850246545e-07,
+        "component_relative_l2": [
+          9.732008601926888e-08,
+          9.684626199702827e-08,
+          5.3161149095981095e-08
+        ]
+      },
+      "gradient_E": {
+        "relative_l2": 6.023157824357778e-06,
+        "max_absolute": 0.003870241430078636,
+        "relative_peak": 2.5804899117360015e-05,
+        "component_relative_l2": [
+          5.299371173548814e-06,
+          9.929368610800516e-06,
+          6.748478525170888e-06,
+          9.929368610801607e-06,
+          5.459913877942147e-06,
+          6.666117010321092e-06,
+          6.748478525182765e-06,
+          6.666117010320845e-06,
+          4.85333733426733e-06
+        ]
+      }
+    },
+    "voxel_n36_f4": {
+      "potential_m2_s2": {
+        "relative_l2": 5.43880027375861e-05,
+        "max_absolute": 1.2790896092695209e-06,
+        "relative_peak": 0.00010640770419990702,
+        "component_relative_l2": [
+          5.43880027375861e-05
+        ]
+      },
+      "gravity_mGal": {
+        "relative_l2": 0.0005052265659676579,
+        "max_absolute": 0.003049425002823153,
+        "relative_peak": 0.0010033978862139415,
+        "component_relative_l2": [
+          0.0006031076495953521,
+          0.0007576346342520638,
+          0.00042777758967588734
+        ]
+      },
+      "gradient_E": {
+        "relative_l2": 0.006424511057135988,
+        "max_absolute": 1.636891447857181,
+        "relative_peak": 0.010914000958634174,
+        "component_relative_l2": [
+          0.004462221182973461,
+          0.008257708415692512,
+          0.005585689482352231,
+          0.008257708415692526,
+          0.007991609485421287,
+          0.00823104257517782,
+          0.005585689482352169,
+          0.00823104257517782,
+          0.005324017502924812
+        ]
+      }
+    }
+  },
+  "quadrature_check": {
+    "indices": [
+      0,
+      105,
+      210,
+      315,
+      420,
+      525,
+      630,
+      735,
+      840,
+      945,
+      1050,
+      1155,
+      1260,
+      1365,
+      1470,
+      1575,
+      1680
+    ],
+    "order": 15,
+    "errors": {
+      "potential_m2_s2": {
+        "relative_l2": 2.2462073258706343e-11,
+        "max_absolute": 8.261828721156661e-13,
+        "relative_peak": 6.960234999673363e-11,
+        "component_relative_l2": [
+          2.2462073258706343e-11
+        ]
+      },
+      "gravity_mGal": {
+        "relative_l2": 3.830176500559138e-09,
+        "max_absolute": 2.6644321859947695e-08,
+        "relative_peak": 8.994414201684135e-09,
+        "component_relative_l2": [
+          5.933533172742312e-09,
+          3.6266631165589235e-09,
+          3.366054931728472e-09
+        ]
+      },
+      "gradient_E": {
+        "relative_l2": 4.1776756527153824e-07,
+        "max_absolute": 0.00013356035358214058,
+        "relative_peak": 9.32302396424838e-07,
+        "component_relative_l2": [
+          4.73757309111937e-07,
+          4.819127211630715e-07,
+          4.01878254700713e-07,
+          4.819127211630715e-07,
+          7.612271587724397e-07,
+          3.0697893165803163e-07,
+          4.01878254700713e-07,
+          3.0697893165803163e-07,
+          3.28448298030201e-07
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 839.4265029001981
+}

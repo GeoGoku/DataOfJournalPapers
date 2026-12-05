@@ -1,0 +1,39 @@
+{
+  "group": "terrain",
+  "method": "bodyfit",
+  "order": 5,
+  "cells": 1152,
+  "source_geometry_bytes": 230400,
+  "quadrature_points": 144000,
+  "observations": 49,
+  "setup_seconds": 0.3796954001300037,
+  "evaluation_seconds": [
+    0.7523717996664345,
+    0.6497553000226617,
+    0.6370275998488069
+  ],
+  "median_seconds": 0.6497553000226617,
+  "min_seconds": 0.6370275998488069,
+  "max_seconds": 0.7523717996664345,
+  "baseline_memory": {
+    "peak_rss_mb": 72.044544,
+    "current_rss_mb": 72.044544
+  },
+  "peak_rss_mb": 104.448,
+  "current_rss_mb": 75.501568,
+  "total_setup_plus_median_seconds": 1.0294507001526654,
+  "errors": {
+    "potential_m2_s2": {
+      "relative_l2": 6.150831689853996e-07,
+      "max_absolute": 1.857214544653818e-08
+    },
+    "gravity_mGal": {
+      "relative_l2": 5.110743788500283e-05,
+      "max_absolute": 0.00030198662279823374
+    },
+    "gradient_E": {
+      "relative_l2": 0.002271572258906189,
+      "max_absolute": 0.513286905457818
+    }
+  }
+}

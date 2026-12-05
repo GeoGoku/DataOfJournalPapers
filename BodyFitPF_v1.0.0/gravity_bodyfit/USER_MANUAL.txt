@@ -1,0 +1,179 @@
+BodyFitPF v1.0.0
+Gravity and magnetic integral modeling with body-fitted hexahedra
+
+1. Installation and scope
+
+Install NumPy, SciPy and Matplotlib from requirements_publication.txt. Python
+3.12 was used for the archived experiments. Run commands from the directory
+containing gravity_bodyfit. No PDE solver, mesh inversion, or measured survey
+is required. The computational core is NumPy/SciPy; Matplotlib makes figures.
+The optional independent reference is installed separately:
+python -m pip install -r gravity_bodyfit/requirements_reference.txt
+
+This release evaluates exterior potential fields for cellwise constant density
+and magnetization. Q1 cells have eight nodes; Q2 cells have 27 nodes. Properties
+are NOT quadratic even when the geometry is Q2. The internal magnetic equation
+uses one vector of magnetization per cell at its mapped center.
+
+2. Coordinates, node order, units
+
+Use a right-handed physical Cartesian frame: x and y horizontal, z positive
+downward (for example x north, y east, z down). Geometry and receivers are in m.
+Cells have shape (N,8,3) or (N,27,3), with shared interface nodes. Observations
+have shape (M,3). Q1 order is the signs array in forward_mesh.SIGNS:
+(-1,-1,-1),(1,-1,-1),(1,1,-1),(-1,1,-1),
+(-1,-1,1),(1,-1,1),(1,1,1),(-1,1,1).
+Q2 order is itertools.product((-1,0,1),repeat=3), last coordinate changing fastest.
+
+Density is kg/m3 and may be a signed contrast. Magnetization and remanence
+are A/m. Susceptibility is dimensionless SI. Background magnetic induction is
+nT. The code uses G=6.67430e-11 SI and the conventional mu0=4*pi*1e-7 H/m.
+
+Gravity outputs: potential_m2_s2, gravity_mGal (M,3), gradient_E (M,3,3).
+U=+G integral rho/R, g=grad U, T_ij=partial g_i/partial x_j.
+Magnetic outputs: potential_A, field_nT (M,3), gradient_nT_m (M,3,3).
+H=-grad(phi); B_anomaly=mu0 H in the nonmagnetic observation region.
+All derivatives refer to PHYSICAL observation coordinates. Tensor entries
+include symmetric duplicates. Exterior tensors have zero trace.
+
+3. Public functions
+
+from gravity_bodyfit import gravity, magnetics, total_field
+from gravity_bodyfit import demag_operator, solve_magnetization, susceptibility
+
+gravity(obs,cells,density,order=6,check=True)
+  Density broadcasts to N. order is Gauss points per reference coordinate,
+  giving order**3 volume points per cell. Returns all gravity observables.
+magnetics(obs,cells,M,order=6,check=True)
+  M broadcasts to (N,3). Computes all magnetic observables for prescribed M.
+magnetics_many(obs,cells,Ms,order=7,check=True)
+  Ms has shape (S,N,3). Shares integrated derivative blocks for S scenarios.
+  Result arrays prepend the scenario dimension; no full sensitivity is stored.
+total_field(B_anomaly,B_background)
+  Both arrays end in dimension 3, in nT. Returns exact_nT, linear_nT and
+  projection_error_nT. The exact magnitude conversion is cancellation-safe.
+  This algebraic exactness does not remove geometry or integration error.
+susceptibility([chi1,chi2,chi3],[rx,ry,rz])
+  Active extrinsic xyz Euler angles in degrees. Material principal directions
+  are independent of mesh directions. Tensors are symmetric, with eigenvalues
+  greater than -1 (positive definite permeability); tests use positive values.
+demag_operator(cells,order=10,max_memory_mb=512,refine_near=True,near_atol=1e-8)
+  Returns dense D and diagnostics. D maps cell magnetization to internal H.
+  Includes self action from the oriented surface integral. Near pairs are
+  reintegrated at increasing face orders until component changes are small.
+  Far pairs retain the chosen base order; compare independent base orders.
+solve_magnetization(cells,chi,B0,remanence=(0,0,0),demag=True,operator=None,...)
+  Solves (I-chi D)M=chi H0+Mr with block-preconditioned GMRES. chi can be scalar,
+  N scalar values, a 3x3 tensor, or N tensors. B0 and Mr can be global or per cell.
+  A precomputed D can be reused for different linear materials and backgrounds.
+  The GMRES residual measures the discrete equation, not physical accuracy.
+adaptive_gravity(obs,cells,density,atol=(1e-9,1e-5,1e-3),max_depth=9)
+  Q1 only. Absolute tolerances correspond to potential, gravity and gradient
+  units above. Both 3/5 and 5/7 differences contribute to an error estimate.
+  The estimate is not a rigorous error bound. Exceeding limits raises an error.
+
+4. A minimal combined magnetic example
+
+import numpy as np
+from gravity_bodyfit.accuracy_geometry import curved_mesh
+cells=curved_mesh(2,degree=2,axes=(125,80,48),centre=(0,0,180))
+obs=np.array([[0.,0.,-30.],[150.,20.,-30.]])
+chi=susceptibility([0.3,1.2,2.1],[20,35,-25])
+B0=np.array([22500.,7500.,44017.04215414752])
+D,assembly=demag_operator(cells,order=8)
+M,solver=solve_magnetization(cells,chi,B0,[12.,-18.,6.],operator=D)
+fields=magnetics(obs,cells,M,order=7)
+delta=total_field(fields['field_nT'],B0)
+
+This small example demonstrates the API, not the accuracy of a fine mesh.
+Run the ellipsoid convergence experiment before selecting a production mesh.
+
+5. Geometry and parameter choices
+
+The supplied constructors are reproducible benchmark builders, not an automatic
+mesh generator for arbitrary geological topology. They provide a central block
+and six radial blocks for curved bodies, conforming polyhedral decompositions,
+and shared terrain/folded interfaces. Q2 geometry reduces smooth-boundary error;
+increasing volume quadrature alone cannot repair an inaccurate physical boundary.
+
+Check convergence in this order: (a) fix geometry and increase quadrature,
+(b) refine or increase the geometric order, (c) for self-demagnetization,
+refine the cellwise M discretization and independently check surface order.
+Use the most demanding requested observable, usually a gradient, as the test.
+Do not normalize density or M to hide volume errors.
+
+For the supplied radial construction, inner_ratio=0.45 and radial_power=1
+are tested starting settings. They are not universal meshing constants.
+Cell Jacobians are checked at 5**3 sample points and at volume integration nodes.
+This is not a proof of global injectivity. Self-intersection and overlap must be
+excluded by construction. Q2 receiver candidate boxes use Bernstein controls;
+unresolved inverse mapping is conservatively rejected. Do not disable check
+unless geometry and exterior observation status have been verified separately.
+
+6. Boundaries and resource use
+
+Active-source interiors and interfaces are excluded by the exterior API.
+There is no validated borehole/cavity workflow. Fixed-order magnetic near-field
+responses need convergence checks; gravity adaptive integration can be costly.
+Linear static susceptibility plus prescribed Mr is supported; hysteresis,
+saturation and remanence evolution are outside scope.
+
+External summation is O(M*N*q**3), processed in bounded observation/source
+blocks. Source quadrature arrays require O(N*q**3) storage. Internal D remains
+dense and requires 72*N**2 bytes for doubles, plus temporary arrays and solver
+storage. A memory preflight is approximate and does not include all Python
+overhead. This release is a verified reference implementation, not an FMM or
+hierarchical-matrix solver. The blockwise exterior calculation and dense internal
+self-demagnetization must not be described as one matrix-free algorithm.
+
+7. Reproduction
+
+Quick verification:
+  python -m unittest gravity_bodyfit.test_forward gravity_bodyfit.test_accuracy gravity_bodyfit.test_publication -v
+New magnetic verification:
+  python -m gravity_bodyfit.publication_experiments --stage all
+Performance (serial, separate from other experiments):
+  python -m gravity_bodyfit.publication_benchmarks
+Historical complete gravity and magnetic campaign:
+  python -m gravity_bodyfit.forward_experiments --stage all
+Gravity accuracy controls:
+  python -m gravity_bodyfit.accuracy_experiments --stage all
+
+The optional ESA reference can be installed normally with pip. The original
+workspace also supports .work/polyhedral_reference as an optional vendor path.
+No external binary or third-party paper is redistributed with this archive.
+Some valid concave fixtures were rejected by ESA's VERIFY check; the archived
+comparison preserves independently validated outward connectivity and records
+the rejection before evaluating unchanged surfaces with its check disabled.
+
+See results_publication/benchmarks.json for the timing protocol and environment.
+Benchmark costs include separate setup and three repeated evaluations. Peak RSS
+is the whole worker process, including imports/reference arrays; operator-only
+memory is reported separately. Rankings apply to the sampled configurations.
+
+8. Provenance and publication status
+
+Results in results_forward and results_accuracy preserve the earlier experiment
+campaigns. results_publication records the magnetic closure and isolated costs.
+The current source supports both Q1 and Q2 volume/surface kernels. The thesis
+reproduction predates this release and is not an exact reimplementation of all
+Zheng (2021) algorithms or experiments.
+
+The publication version is distributed in the BodyFitPF_v1.0.0 directory of
+https://github.com/GeoGoku/DataOfJournalPapers. Use a commit permalink for exact
+version retrieval. Future development will be distributed separately. A
+persistent archive identifier is still required before GMD submission.
+
+Revision checks (4 December 2026)
+Absolute U/g/T tolerances must be three finite positive values. Refinement depth
+is a nonnegative integer. Magnetic rotations are three finite angles; solver
+tolerance is finite and in (0,1), with a positive integer iteration limit.
+Near-pair tolerance and memory limits must be finite and positive. Invalid
+controls raise ValueError before solving. Regression suite: 20 tests.
+
+Dense publication maps
+python -m gravity_bodyfit.publication_dense_maps
+Directly recomputes a 41 x 41 terrain-following receiver grid using Q1 q=11,
+independent polyhedral references and the sampled-fraction prism baseline.
+Saved as results_publication/dense_terrain_maps.npz and .json. These arrays
+are separate from the unchanged 49-receiver convergence and timing results.

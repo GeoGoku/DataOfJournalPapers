@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "stage": "magnetic",
+  "all_experiment_assertions_passed": true,
+  "execution": "sphere suite and corrected dual-complex follow-up, both audited",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "date": "2026-11-22",
+  "data": "deterministic synthetic models"
+}

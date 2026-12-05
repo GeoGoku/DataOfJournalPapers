@@ -1,0 +1,26 @@
+{
+  "group": "external",
+  "physics": "magnetic",
+  "n": 2,
+  "nobs_axis": 7,
+  "cells": 32,
+  "source_geometry_bytes": 20736,
+  "quadrature_points": 4000,
+  "observations": 49,
+  "setup_seconds": 0.11844100011512637,
+  "evaluation_seconds": [
+    0.0430715000256896,
+    0.04345270013436675,
+    0.04462329996749759
+  ],
+  "median_seconds": 0.04345270013436675,
+  "min_seconds": 0.0430715000256896,
+  "max_seconds": 0.04462329996749759,
+  "baseline_memory": {
+    "peak_rss_mb": 71.94624,
+    "current_rss_mb": 71.94624
+  },
+  "peak_rss_mb": 80.85504,
+  "current_rss_mb": 74.276864,
+  "total_setup_plus_median_seconds": 0.16189370024949312
+}

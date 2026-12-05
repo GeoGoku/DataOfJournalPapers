@@ -1,0 +1,26 @@
+{
+  "group": "external",
+  "physics": "gravity",
+  "n": 8,
+  "nobs_axis": 7,
+  "cells": 2048,
+  "source_geometry_bytes": 1327104,
+  "quadrature_points": 256000,
+  "observations": 49,
+  "setup_seconds": 0.857184199616313,
+  "evaluation_seconds": [
+    1.6420070002786815,
+    1.4867696999572217,
+    1.3380209999158978
+  ],
+  "median_seconds": 1.4867696999572217,
+  "min_seconds": 1.3380209999158978,
+  "max_seconds": 1.6420070002786815,
+  "baseline_memory": {
+    "peak_rss_mb": 71.991296,
+    "current_rss_mb": 71.991296
+  },
+  "peak_rss_mb": 126.631936,
+  "current_rss_mb": 77.492224,
+  "total_setup_plus_median_seconds": 2.3439538995735347
+}

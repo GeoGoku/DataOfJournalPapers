@@ -1,0 +1,60 @@
+{
+  "group": "demag",
+  "n": 3,
+  "cells": 81,
+  "operator_mb": 0.472392,
+  "observations": 0,
+  "setup_seconds": 0.000847300048917532,
+  "evaluation_seconds": [
+    6.03488070005551,
+    5.878294399939477,
+    5.882009800057858
+  ],
+  "median_seconds": 5.882009800057858,
+  "min_seconds": 5.878294399939477,
+  "max_seconds": 6.03488070005551,
+  "baseline_memory": {
+    "peak_rss_mb": 72.101888,
+    "current_rss_mb": 72.101888
+  },
+  "peak_rss_mb": 98.123776,
+  "current_rss_mb": 75.07968,
+  "total_setup_plus_median_seconds": 5.882857100106776,
+  "last_assembly": {
+    "order": 8,
+    "geometry_degree": 2,
+    "near_refinement": true,
+    "max_surface_order": 40,
+    "near_pair_evaluations": 5164,
+    "max_accepted_near_change": 9.982883505954554e-09,
+    "near_absolute_tolerance": 1e-08,
+    "assembly_seconds": 5.850784000009298,
+    "operator_mb": 0.472392,
+    "max_self_trace_error": 2.5064395003937534e-12,
+    "max_trace_identity_error": 2.5086877020186193e-12
+  },
+  "last_solver": {
+    "demag": true,
+    "iterations": 15,
+    "relative_residual": 1.9960391242859253e-11,
+    "converged": true,
+    "solve_seconds": 0.0016735997051000595,
+    "residual_history": [
+      0.02708942314145039,
+      0.004858188153902322,
+      0.0010106419163832983,
+      0.0002720672258705032,
+      5.584810569735801e-05,
+      1.1252429030675514e-05,
+      2.708179313051906e-06,
+      5.917306918257082e-07,
+      1.4809725868775546e-07,
+      3.1798924098744846e-08,
+      6.420121104625546e-09,
+      1.3821935708837953e-09,
+      3.4166218274014096e-10,
+      5.744939001870156e-11,
+      1.1773047058971404e-11
+    ]
+  }
+}

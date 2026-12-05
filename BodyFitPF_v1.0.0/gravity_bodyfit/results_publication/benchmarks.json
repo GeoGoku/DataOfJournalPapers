@@ -1,0 +1,1214 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "group": "terrain",
+      "method": "bodyfit",
+      "order": 3,
+      "cells": 1152,
+      "source_geometry_bytes": 230400,
+      "quadrature_points": 31104,
+      "observations": 49,
+      "setup_seconds": 0.38332719961181283,
+      "evaluation_seconds": [
+        0.11034770030528307,
+        0.11039749998599291,
+        0.11351709999144077
+      ],
+      "median_seconds": 0.11039749998599291,
+      "min_seconds": 0.11034770030528307,
+      "max_seconds": 0.11351709999144077,
+      "baseline_memory": {
+        "peak_rss_mb": 72.11008,
+        "current_rss_mb": 72.11008
+      },
+      "peak_rss_mb": 104.669184,
+      "current_rss_mb": 76.201984,
+      "total_setup_plus_median_seconds": 0.49372469959780574,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 1.2547403693556904e-05,
+          "max_absolute": 3.943563981461534e-07
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0007869168243091631,
+          "max_absolute": 0.003446860853804967
+        },
+        "gradient_E": {
+          "relative_l2": 0.023345621595082473,
+          "max_absolute": 3.957536026091077
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "bodyfit",
+      "order": 5,
+      "cells": 1152,
+      "source_geometry_bytes": 230400,
+      "quadrature_points": 144000,
+      "observations": 49,
+      "setup_seconds": 0.3796954001300037,
+      "evaluation_seconds": [
+        0.7523717996664345,
+        0.6497553000226617,
+        0.6370275998488069
+      ],
+      "median_seconds": 0.6497553000226617,
+      "min_seconds": 0.6370275998488069,
+      "max_seconds": 0.7523717996664345,
+      "baseline_memory": {
+        "peak_rss_mb": 72.044544,
+        "current_rss_mb": 72.044544
+      },
+      "peak_rss_mb": 104.448,
+      "current_rss_mb": 75.501568,
+      "total_setup_plus_median_seconds": 1.0294507001526654,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 6.150831689853996e-07,
+          "max_absolute": 1.857214544653818e-08
+        },
+        "gravity_mGal": {
+          "relative_l2": 5.110743788500283e-05,
+          "max_absolute": 0.00030198662279823374
+        },
+        "gradient_E": {
+          "relative_l2": 0.002271572258906189,
+          "max_absolute": 0.513286905457818
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "bodyfit",
+      "order": 7,
+      "cells": 1152,
+      "source_geometry_bytes": 230400,
+      "quadrature_points": 395136,
+      "observations": 49,
+      "setup_seconds": 0.4475338002666831,
+      "evaluation_seconds": [
+        5.193279899656773,
+        5.205613400321454,
+        5.303105299826711
+      ],
+      "median_seconds": 5.205613400321454,
+      "min_seconds": 5.193279899656773,
+      "max_seconds": 5.303105299826711,
+      "baseline_memory": {
+        "peak_rss_mb": 72.044544,
+        "current_rss_mb": 72.044544
+      },
+      "peak_rss_mb": 121.503744,
+      "current_rss_mb": 76.6976,
+      "total_setup_plus_median_seconds": 5.653147200588137,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 4.099612190580783e-08,
+          "max_absolute": 1.2518003803668742e-09
+        },
+        "gravity_mGal": {
+          "relative_l2": 4.335571580969391e-06,
+          "max_absolute": 2.6919962903271255e-05
+        },
+        "gradient_E": {
+          "relative_l2": 0.0002540992634932933,
+          "max_absolute": 0.05784668201707177
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "bodyfit",
+      "order": 9,
+      "cells": 1152,
+      "source_geometry_bytes": 230400,
+      "quadrature_points": 839808,
+      "observations": 49,
+      "setup_seconds": 0.4207678004167974,
+      "evaluation_seconds": [
+        11.208562199957669,
+        12.062778300140053,
+        11.16128859994933
+      ],
+      "median_seconds": 11.208562199957669,
+      "min_seconds": 11.16128859994933,
+      "max_seconds": 12.062778300140053,
+      "baseline_memory": {
+        "peak_rss_mb": 72.224768,
+        "current_rss_mb": 72.224768
+      },
+      "peak_rss_mb": 172.21632,
+      "current_rss_mb": 76.046336,
+      "total_setup_plus_median_seconds": 11.629330000374466,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 2.3664582746291844e-09,
+          "max_absolute": 1.0275739287246566e-10
+        },
+        "gravity_mGal": {
+          "relative_l2": 4.05328923580173e-07,
+          "max_absolute": 2.4243586298489106e-06
+        },
+        "gradient_E": {
+          "relative_l2": 2.997952290613532e-05,
+          "max_absolute": 0.006055779202917222
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "bodyfit",
+      "order": 11,
+      "cells": 1152,
+      "source_geometry_bytes": 230400,
+      "quadrature_points": 1533312,
+      "observations": 49,
+      "setup_seconds": 0.3886918998323381,
+      "evaluation_seconds": [
+        20.06116810021922,
+        20.05919100018218,
+        20.16746039967984
+      ],
+      "median_seconds": 20.06116810021922,
+      "min_seconds": 20.05919100018218,
+      "max_seconds": 20.16746039967984,
+      "baseline_memory": {
+        "peak_rss_mb": 72.134656,
+        "current_rss_mb": 72.134656
+      },
+      "peak_rss_mb": 248.967168,
+      "current_rss_mb": 76.664832,
+      "total_setup_plus_median_seconds": 20.449860000051558,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 2.2111655591422102e-10,
+          "max_absolute": 8.672170620505071e-12
+        },
+        "gravity_mGal": {
+          "relative_l2": 4.000603848526846e-08,
+          "max_absolute": 2.9193848805064704e-07
+        },
+        "gradient_E": {
+          "relative_l2": 3.551451562647739e-06,
+          "max_absolute": 0.0010015593457310956
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "voxel",
+      "n": 12,
+      "fractions": 4,
+      "cells": 1595,
+      "source_geometry_bytes": 89320,
+      "candidate_cells": 1728,
+      "active_cells": 1595,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53164826485.56593,
+      "observations": 49,
+      "setup_seconds": 0.031142900232225657,
+      "evaluation_seconds": [
+        0.1396765001118183,
+        0.1304093999788165,
+        0.13758919993415475
+      ],
+      "median_seconds": 0.13758919993415475,
+      "min_seconds": 0.1304093999788165,
+      "max_seconds": 0.1396765001118183,
+      "baseline_memory": {
+        "peak_rss_mb": 72.323072,
+        "current_rss_mb": 72.323072
+      },
+      "peak_rss_mb": 75.112448,
+      "current_rss_mb": 74.489856,
+      "total_setup_plus_median_seconds": 0.1687321001663804,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.0006588602737290457,
+          "max_absolute": 1.8716033366217993e-05
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.006909659533330385,
+          "max_absolute": 0.027353712452077295
+        },
+        "gradient_E": {
+          "relative_l2": 0.0997208433567646,
+          "max_absolute": 27.50162691655771
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "voxel",
+      "n": 24,
+      "fractions": 4,
+      "cells": 12490,
+      "source_geometry_bytes": 699440,
+      "candidate_cells": 13824,
+      "active_cells": 12490,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53183848185.9794,
+      "observations": 49,
+      "setup_seconds": 0.22827350022271276,
+      "evaluation_seconds": [
+        0.9885606998577714,
+        1.0306632998399436,
+        0.9661563998088241
+      ],
+      "median_seconds": 0.9885606998577714,
+      "min_seconds": 0.9661563998088241,
+      "max_seconds": 1.0306632998399436,
+      "baseline_memory": {
+        "peak_rss_mb": 72.17152,
+        "current_rss_mb": 72.17152
+      },
+      "peak_rss_mb": 80.044032,
+      "current_rss_mb": 76.152832,
+      "total_setup_plus_median_seconds": 1.2168342000804842,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.00012956546265876514,
+          "max_absolute": 2.6783765427491196e-06
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0014628170494275722,
+          "max_absolute": 0.007568175912967934
+        },
+        "gradient_E": {
+          "relative_l2": 0.016464988621592673,
+          "max_absolute": 3.344427485393112
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "voxel",
+      "n": 36,
+      "fractions": 4,
+      "cells": 41809,
+      "source_geometry_bytes": 2341304,
+      "candidate_cells": 46656,
+      "active_cells": 41809,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53186456054.418304,
+      "observations": 49,
+      "setup_seconds": 0.7745177000761032,
+      "evaluation_seconds": [
+        3.3099420000799,
+        3.225281100254506,
+        3.5824808003380895
+      ],
+      "median_seconds": 3.3099420000799,
+      "min_seconds": 3.225281100254506,
+      "max_seconds": 3.5824808003380895,
+      "baseline_memory": {
+        "peak_rss_mb": 72.073216,
+        "current_rss_mb": 72.073216
+      },
+      "peak_rss_mb": 92.946432,
+      "current_rss_mb": 80.084992,
+      "total_setup_plus_median_seconds": 4.084459700156003,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 5.76756709020393e-05,
+          "max_absolute": 1.1645022871993593e-06
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.0005677843392713602,
+          "max_absolute": 0.0024427055552693755
+        },
+        "gradient_E": {
+          "relative_l2": 0.006446748424529316,
+          "max_absolute": 1.463540976509691
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "voxel",
+      "n": 48,
+      "fractions": 4,
+      "cells": 98729,
+      "source_geometry_bytes": 5528824,
+      "candidate_cells": 110592,
+      "active_cells": 98729,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53187602745.60425,
+      "observations": 49,
+      "setup_seconds": 1.9273971999064088,
+      "evaluation_seconds": [
+        8.462253599893302,
+        8.301718399859965,
+        7.991518100257963
+      ],
+      "median_seconds": 8.301718399859965,
+      "min_seconds": 7.991518100257963,
+      "max_seconds": 8.462253599893302,
+      "baseline_memory": {
+        "peak_rss_mb": 71.839744,
+        "current_rss_mb": 71.839744
+      },
+      "peak_rss_mb": 114.917376,
+      "current_rss_mb": 82.808832,
+      "total_setup_plus_median_seconds": 10.229115599766374,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 4.067494319331321e-05,
+          "max_absolute": 9.025662800095369e-07
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.00029019389172970874,
+          "max_absolute": 0.001431865562471435
+        },
+        "gradient_E": {
+          "relative_l2": 0.0032128544334239072,
+          "max_absolute": 0.8193823099345785
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "voxel",
+      "n": 64,
+      "fractions": 4,
+      "cells": 233295,
+      "source_geometry_bytes": 13064520,
+      "candidate_cells": 262144,
+      "active_cells": 233295,
+      "fraction_samples_per_axis": 4,
+      "signed_mass_kg": 53186031892.91718,
+      "observations": 49,
+      "setup_seconds": 4.894984700251371,
+      "evaluation_seconds": [
+        19.109806299675256,
+        18.834095899946988,
+        20.427525100298226
+      ],
+      "median_seconds": 19.109806299675256,
+      "min_seconds": 18.834095899946988,
+      "max_seconds": 20.427525100298226,
+      "baseline_memory": {
+        "peak_rss_mb": 71.806976,
+        "current_rss_mb": 71.806976
+      },
+      "peak_rss_mb": 168.640512,
+      "current_rss_mb": 90.390528,
+      "total_setup_plus_median_seconds": 24.004790999926627,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 4.8781270497766614e-05,
+          "max_absolute": 7.818323659505161e-07
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.00017608130714244846,
+          "max_absolute": 0.0009585403582961227
+        },
+        "gradient_E": {
+          "relative_l2": 0.0018272198588697847,
+          "max_absolute": 0.6710260844633495
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "voxel",
+      "n": 24,
+      "fractions": 1,
+      "cells": 12185,
+      "source_geometry_bytes": 682360,
+      "candidate_cells": 13824,
+      "active_cells": 12185,
+      "fraction_samples_per_axis": 1,
+      "signed_mass_kg": 53254349682.10225,
+      "observations": 49,
+      "setup_seconds": 0.008624800015240908,
+      "evaluation_seconds": [
+        1.0639073001220822,
+        1.0085489000193775,
+        0.9627275997772813
+      ],
+      "median_seconds": 1.0085489000193775,
+      "min_seconds": 0.9627275997772813,
+      "max_seconds": 1.0639073001220822,
+      "baseline_memory": {
+        "peak_rss_mb": 71.872512,
+        "current_rss_mb": 71.872512
+      },
+      "peak_rss_mb": 79.642624,
+      "current_rss_mb": 76.558336,
+      "total_setup_plus_median_seconds": 1.0171737000346184,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.0015499350917247737,
+          "max_absolute": 2.895959516665235e-05
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.008649334987958416,
+          "max_absolute": 0.044485924331270854
+        },
+        "gradient_E": {
+          "relative_l2": 0.08054586805293908,
+          "max_absolute": 15.569343754718195
+        }
+      }
+    },
+    {
+      "group": "terrain",
+      "method": "voxel",
+      "n": 36,
+      "fractions": 1,
+      "cells": 41133,
+      "source_geometry_bytes": 2303448,
+      "candidate_cells": 46656,
+      "active_cells": 41133,
+      "fraction_samples_per_axis": 1,
+      "signed_mass_kg": 53107961651.325005,
+      "observations": 49,
+      "setup_seconds": 0.03273960016667843,
+      "evaluation_seconds": [
+        3.2402368998155,
+        3.2237897999584675,
+        3.3182039000093937
+      ],
+      "median_seconds": 3.2402368998155,
+      "min_seconds": 3.2237897999584675,
+      "max_seconds": 3.3182039000093937,
+      "baseline_memory": {
+        "peak_rss_mb": 71.950336,
+        "current_rss_mb": 71.950336
+      },
+      "peak_rss_mb": 92.479488,
+      "current_rss_mb": 79.265792,
+      "total_setup_plus_median_seconds": 3.272976499982178,
+      "errors": {
+        "potential_m2_s2": {
+          "relative_l2": 0.0014847478388932973,
+          "max_absolute": 2.8630279667374303e-05
+        },
+        "gravity_mGal": {
+          "relative_l2": 0.004832687070325828,
+          "max_absolute": 0.02367957428058398
+        },
+        "gradient_E": {
+          "relative_l2": 0.0437581907462158,
+          "max_absolute": 6.869085028626742
+        }
+      }
+    },
+    {
+      "group": "external",
+      "physics": "gravity",
+      "n": 2,
+      "nobs_axis": 7,
+      "cells": 32,
+      "source_geometry_bytes": 20736,
+      "quadrature_points": 4000,
+      "observations": 49,
+      "setup_seconds": 0.09323979960754514,
+      "evaluation_seconds": [
+        0.025442299898713827,
+        0.027196200098842382,
+        0.024350000079721212
+      ],
+      "median_seconds": 0.025442299898713827,
+      "min_seconds": 0.024350000079721212,
+      "max_seconds": 0.027196200098842382,
+      "baseline_memory": {
+        "peak_rss_mb": 72.019968,
+        "current_rss_mb": 72.019968
+      },
+      "peak_rss_mb": 80.646144,
+      "current_rss_mb": 73.977856,
+      "total_setup_plus_median_seconds": 0.11868209950625896
+    },
+    {
+      "group": "external",
+      "physics": "gravity",
+      "n": 4,
+      "nobs_axis": 7,
+      "cells": 256,
+      "source_geometry_bytes": 165888,
+      "quadrature_points": 32000,
+      "observations": 49,
+      "setup_seconds": 0.16529549984261394,
+      "evaluation_seconds": [
+        0.1873873001895845,
+        0.19627700001001358,
+        0.19611919997259974
+      ],
+      "median_seconds": 0.19611919997259974,
+      "min_seconds": 0.1873873001895845,
+      "max_seconds": 0.19627700001001358,
+      "baseline_memory": {
+        "peak_rss_mb": 72.024064,
+        "current_rss_mb": 72.024064
+      },
+      "peak_rss_mb": 86.09792,
+      "current_rss_mb": 74.919936,
+      "total_setup_plus_median_seconds": 0.3614146998152137
+    },
+    {
+      "group": "external",
+      "physics": "gravity",
+      "n": 6,
+      "nobs_axis": 7,
+      "cells": 864,
+      "source_geometry_bytes": 559872,
+      "quadrature_points": 108000,
+      "observations": 49,
+      "setup_seconds": 0.3925924999639392,
+      "evaluation_seconds": [
+        0.6185296000912786,
+        0.6393014998175204,
+        0.6259391000494361
+      ],
+      "median_seconds": 0.6259391000494361,
+      "min_seconds": 0.6185296000912786,
+      "max_seconds": 0.6393014998175204,
+      "baseline_memory": {
+        "peak_rss_mb": 71.958528,
+        "current_rss_mb": 71.958528
+      },
+      "peak_rss_mb": 96.182272,
+      "current_rss_mb": 74.244096,
+      "total_setup_plus_median_seconds": 1.0185316000133753
+    },
+    {
+      "group": "external",
+      "physics": "gravity",
+      "n": 8,
+      "nobs_axis": 7,
+      "cells": 2048,
+      "source_geometry_bytes": 1327104,
+      "quadrature_points": 256000,
+      "observations": 49,
+      "setup_seconds": 0.857184199616313,
+      "evaluation_seconds": [
+        1.6420070002786815,
+        1.4867696999572217,
+        1.3380209999158978
+      ],
+      "median_seconds": 1.4867696999572217,
+      "min_seconds": 1.3380209999158978,
+      "max_seconds": 1.6420070002786815,
+      "baseline_memory": {
+        "peak_rss_mb": 71.991296,
+        "current_rss_mb": 71.991296
+      },
+      "peak_rss_mb": 126.631936,
+      "current_rss_mb": 77.492224,
+      "total_setup_plus_median_seconds": 2.3439538995735347
+    },
+    {
+      "group": "external",
+      "physics": "gravity",
+      "n": 4,
+      "nobs_axis": 3,
+      "cells": 256,
+      "source_geometry_bytes": 165888,
+      "quadrature_points": 32000,
+      "observations": 9,
+      "setup_seconds": 0.1687988000921905,
+      "evaluation_seconds": [
+        0.07191539974883199,
+        0.07217410020530224,
+        0.07246589986607432
+      ],
+      "median_seconds": 0.07217410020530224,
+      "min_seconds": 0.07191539974883199,
+      "max_seconds": 0.07246589986607432,
+      "baseline_memory": {
+        "peak_rss_mb": 71.880704,
+        "current_rss_mb": 71.880704
+      },
+      "peak_rss_mb": 84.447232,
+      "current_rss_mb": 74.739712,
+      "total_setup_plus_median_seconds": 0.24097290029749274
+    },
+    {
+      "group": "external",
+      "physics": "gravity",
+      "n": 4,
+      "nobs_axis": 13,
+      "cells": 256,
+      "source_geometry_bytes": 165888,
+      "quadrature_points": 32000,
+      "observations": 169,
+      "setup_seconds": 0.16875800024718046,
+      "evaluation_seconds": [
+        0.5677734999917448,
+        0.5768487001769245,
+        0.5984567999839783
+      ],
+      "median_seconds": 0.5768487001769245,
+      "min_seconds": 0.5677734999917448,
+      "max_seconds": 0.5984567999839783,
+      "baseline_memory": {
+        "peak_rss_mb": 71.974912,
+        "current_rss_mb": 71.974912
+      },
+      "peak_rss_mb": 86.069248,
+      "current_rss_mb": 74.60864,
+      "total_setup_plus_median_seconds": 0.7456067004241049
+    },
+    {
+      "group": "external",
+      "physics": "magnetic",
+      "n": 2,
+      "nobs_axis": 7,
+      "cells": 32,
+      "source_geometry_bytes": 20736,
+      "quadrature_points": 4000,
+      "observations": 49,
+      "setup_seconds": 0.11844100011512637,
+      "evaluation_seconds": [
+        0.0430715000256896,
+        0.04345270013436675,
+        0.04462329996749759
+      ],
+      "median_seconds": 0.04345270013436675,
+      "min_seconds": 0.0430715000256896,
+      "max_seconds": 0.04462329996749759,
+      "baseline_memory": {
+        "peak_rss_mb": 71.94624,
+        "current_rss_mb": 71.94624
+      },
+      "peak_rss_mb": 80.85504,
+      "current_rss_mb": 74.276864,
+      "total_setup_plus_median_seconds": 0.16189370024949312
+    },
+    {
+      "group": "external",
+      "physics": "magnetic",
+      "n": 4,
+      "nobs_axis": 7,
+      "cells": 256,
+      "source_geometry_bytes": 165888,
+      "quadrature_points": 32000,
+      "observations": 49,
+      "setup_seconds": 0.19025749992579222,
+      "evaluation_seconds": [
+        0.4445156999863684,
+        0.3579214997589588,
+        0.3412478999234736
+      ],
+      "median_seconds": 0.3579214997589588,
+      "min_seconds": 0.3412478999234736,
+      "max_seconds": 0.4445156999863684,
+      "baseline_memory": {
+        "peak_rss_mb": 72.13056,
+        "current_rss_mb": 72.13056
+      },
+      "peak_rss_mb": 86.749184,
+      "current_rss_mb": 75.005952,
+      "total_setup_plus_median_seconds": 0.548178999684751
+    },
+    {
+      "group": "external",
+      "physics": "magnetic",
+      "n": 6,
+      "nobs_axis": 7,
+      "cells": 864,
+      "source_geometry_bytes": 559872,
+      "quadrature_points": 108000,
+      "observations": 49,
+      "setup_seconds": 0.37944940011948347,
+      "evaluation_seconds": [
+        1.1125312000513077,
+        1.0874214000068605,
+        1.0831881002523005
+      ],
+      "median_seconds": 1.0874214000068605,
+      "min_seconds": 1.0831881002523005,
+      "max_seconds": 1.1125312000513077,
+      "baseline_memory": {
+        "peak_rss_mb": 71.92576,
+        "current_rss_mb": 71.92576
+      },
+      "peak_rss_mb": 96.11264,
+      "current_rss_mb": 74.276864,
+      "total_setup_plus_median_seconds": 1.466870800126344
+    },
+    {
+      "group": "external",
+      "physics": "magnetic",
+      "n": 8,
+      "nobs_axis": 7,
+      "cells": 2048,
+      "source_geometry_bytes": 1327104,
+      "quadrature_points": 256000,
+      "observations": 49,
+      "setup_seconds": 0.7787651000544429,
+      "evaluation_seconds": [
+        2.5248602996580303,
+        2.4875583997927606,
+        2.476933700032532
+      ],
+      "median_seconds": 2.4875583997927606,
+      "min_seconds": 2.476933700032532,
+      "max_seconds": 2.5248602996580303,
+      "baseline_memory": {
+        "peak_rss_mb": 71.749632,
+        "current_rss_mb": 71.749632
+      },
+      "peak_rss_mb": 126.373888,
+      "current_rss_mb": 75.444224,
+      "total_setup_plus_median_seconds": 3.2663234998472035
+    },
+    {
+      "group": "external",
+      "physics": "magnetic",
+      "n": 4,
+      "nobs_axis": 3,
+      "cells": 256,
+      "source_geometry_bytes": 165888,
+      "quadrature_points": 32000,
+      "observations": 9,
+      "setup_seconds": 0.16856459993869066,
+      "evaluation_seconds": [
+        0.09638030035421252,
+        0.09266289975494146,
+        0.0918855001218617
+      ],
+      "median_seconds": 0.09266289975494146,
+      "min_seconds": 0.0918855001218617,
+      "max_seconds": 0.09638030035421252,
+      "baseline_memory": {
+        "peak_rss_mb": 71.835648,
+        "current_rss_mb": 71.835648
+      },
+      "peak_rss_mb": 85.159936,
+      "current_rss_mb": 74.735616,
+      "total_setup_plus_median_seconds": 0.2612274996936321
+    },
+    {
+      "group": "external",
+      "physics": "magnetic",
+      "n": 4,
+      "nobs_axis": 13,
+      "cells": 256,
+      "source_geometry_bytes": 165888,
+      "quadrature_points": 32000,
+      "observations": 169,
+      "setup_seconds": 0.16458619991317391,
+      "evaluation_seconds": [
+        1.0316546997055411,
+        1.031781299971044,
+        0.9930365001782775
+      ],
+      "median_seconds": 1.0316546997055411,
+      "min_seconds": 0.9930365001782775,
+      "max_seconds": 1.031781299971044,
+      "baseline_memory": {
+        "peak_rss_mb": 72.282112,
+        "current_rss_mb": 72.282112
+      },
+      "peak_rss_mb": 86.798336,
+      "current_rss_mb": 75.292672,
+      "total_setup_plus_median_seconds": 1.196240899618715
+    },
+    {
+      "group": "demag",
+      "n": 2,
+      "cells": 32,
+      "operator_mb": 0.073728,
+      "observations": 0,
+      "setup_seconds": 0.0008918996900320053,
+      "evaluation_seconds": [
+        2.311381899751723,
+        2.2865474997088313,
+        2.2636861000210047
+      ],
+      "median_seconds": 2.2865474997088313,
+      "min_seconds": 2.2636861000210047,
+      "max_seconds": 2.311381899751723,
+      "baseline_memory": {
+        "peak_rss_mb": 71.852032,
+        "current_rss_mb": 71.852032
+      },
+      "peak_rss_mb": 95.256576,
+      "current_rss_mb": 76.386304,
+      "total_setup_plus_median_seconds": 2.2874393993988633,
+      "last_assembly": {
+        "order": 8,
+        "geometry_degree": 2,
+        "near_refinement": true,
+        "max_surface_order": 56,
+        "near_pair_evaluations": 1344,
+        "max_accepted_near_change": 7.570384097377314e-09,
+        "near_absolute_tolerance": 1e-08,
+        "assembly_seconds": 2.245667800307274,
+        "operator_mb": 0.073728,
+        "max_self_trace_error": 3.3506530883187224e-13,
+        "max_trace_identity_error": 1.5533963004799034e-12
+      },
+      "last_solver": {
+        "demag": true,
+        "iterations": 13,
+        "relative_residual": 5.545653293973378e-11,
+        "converged": true,
+        "solve_seconds": 0.0014252997934818268,
+        "residual_history": [
+          0.02729133057927248,
+          0.007226323781811533,
+          0.0013995276970836222,
+          0.00019983175723046746,
+          3.885149313379017e-05,
+          6.857886847083069e-06,
+          1.0180717279562397e-06,
+          2.393695763492076e-07,
+          4.486276806725362e-08,
+          8.968397883233874e-09,
+          1.3258100777215473e-09,
+          2.1696573025029467e-10,
+          3.570668266532285e-11
+        ]
+      }
+    },
+    {
+      "group": "demag",
+      "n": 3,
+      "cells": 81,
+      "operator_mb": 0.472392,
+      "observations": 0,
+      "setup_seconds": 0.000847300048917532,
+      "evaluation_seconds": [
+        6.03488070005551,
+        5.878294399939477,
+        5.882009800057858
+      ],
+      "median_seconds": 5.882009800057858,
+      "min_seconds": 5.878294399939477,
+      "max_seconds": 6.03488070005551,
+      "baseline_memory": {
+        "peak_rss_mb": 72.101888,
+        "current_rss_mb": 72.101888
+      },
+      "peak_rss_mb": 98.123776,
+      "current_rss_mb": 75.07968,
+      "total_setup_plus_median_seconds": 5.882857100106776,
+      "last_assembly": {
+        "order": 8,
+        "geometry_degree": 2,
+        "near_refinement": true,
+        "max_surface_order": 40,
+        "near_pair_evaluations": 5164,
+        "max_accepted_near_change": 9.982883505954554e-09,
+        "near_absolute_tolerance": 1e-08,
+        "assembly_seconds": 5.850784000009298,
+        "operator_mb": 0.472392,
+        "max_self_trace_error": 2.5064395003937534e-12,
+        "max_trace_identity_error": 2.5086877020186193e-12
+      },
+      "last_solver": {
+        "demag": true,
+        "iterations": 15,
+        "relative_residual": 1.9960391242859253e-11,
+        "converged": true,
+        "solve_seconds": 0.0016735997051000595,
+        "residual_history": [
+          0.02708942314145039,
+          0.004858188153902322,
+          0.0010106419163832983,
+          0.0002720672258705032,
+          5.584810569735801e-05,
+          1.1252429030675514e-05,
+          2.708179313051906e-06,
+          5.917306918257082e-07,
+          1.4809725868775546e-07,
+          3.1798924098744846e-08,
+          6.420121104625546e-09,
+          1.3821935708837953e-09,
+          3.4166218274014096e-10,
+          5.744939001870156e-11,
+          1.1773047058971404e-11
+        ]
+      }
+    },
+    {
+      "group": "demag",
+      "n": 4,
+      "cells": 256,
+      "operator_mb": 4.718592,
+      "observations": 0,
+      "setup_seconds": 0.001688800286501646,
+      "evaluation_seconds": [
+        26.659235199913383,
+        27.443455799948424,
+        26.750940199941397
+      ],
+      "median_seconds": 26.750940199941397,
+      "min_seconds": 26.659235199913383,
+      "max_seconds": 27.443455799948424,
+      "baseline_memory": {
+        "peak_rss_mb": 72.220672,
+        "current_rss_mb": 72.220672
+      },
+      "peak_rss_mb": 109.40416,
+      "current_rss_mb": 78.966784,
+      "total_setup_plus_median_seconds": 26.7526290002279,
+      "last_assembly": {
+        "order": 8,
+        "geometry_degree": 2,
+        "near_refinement": true,
+        "max_surface_order": 80,
+        "near_pair_evaluations": 22760,
+        "max_accepted_near_change": 9.529303013344759e-09,
+        "near_absolute_tolerance": 1e-08,
+        "assembly_seconds": 26.645465299952775,
+        "operator_mb": 4.718592,
+        "max_self_trace_error": 1.847744179883648e-12,
+        "max_trace_identity_error": 4.1907833540216766e-12
+      },
+      "last_solver": {
+        "demag": true,
+        "iterations": 16,
+        "relative_residual": 3.3284804029330003e-11,
+        "converged": true,
+        "solve_seconds": 0.0053968001157045364,
+        "residual_history": [
+          0.03571329361175609,
+          0.009476324909252029,
+          0.0021886754239038037,
+          0.00045193701304798426,
+          0.00010376334453036618,
+          2.352118046710023e-05,
+          5.693963799489828e-06,
+          1.3267274282672488e-06,
+          3.350426147243304e-07,
+          8.974835370044941e-08,
+          2.026971638884979e-08,
+          4.74894856694788e-09,
+          1.1055688045328989e-09,
+          2.815519544380653e-10,
+          7.382436640702717e-11,
+          1.9590633695964067e-11
+        ]
+      }
+    }
+  ],
+  "error_budgets": [
+    {
+      "target_gradient_relative_l2": 0.01,
+      "bodyfit": {
+        "group": "terrain",
+        "method": "bodyfit",
+        "order": 5,
+        "cells": 1152,
+        "source_geometry_bytes": 230400,
+        "quadrature_points": 144000,
+        "observations": 49,
+        "setup_seconds": 0.3796954001300037,
+        "evaluation_seconds": [
+          0.7523717996664345,
+          0.6497553000226617,
+          0.6370275998488069
+        ],
+        "median_seconds": 0.6497553000226617,
+        "min_seconds": 0.6370275998488069,
+        "max_seconds": 0.7523717996664345,
+        "baseline_memory": {
+          "peak_rss_mb": 72.044544,
+          "current_rss_mb": 72.044544
+        },
+        "peak_rss_mb": 104.448,
+        "current_rss_mb": 75.501568,
+        "total_setup_plus_median_seconds": 1.0294507001526654,
+        "errors": {
+          "potential_m2_s2": {
+            "relative_l2": 6.150831689853996e-07,
+            "max_absolute": 1.857214544653818e-08
+          },
+          "gravity_mGal": {
+            "relative_l2": 5.110743788500283e-05,
+            "max_absolute": 0.00030198662279823374
+          },
+          "gradient_E": {
+            "relative_l2": 0.002271572258906189,
+            "max_absolute": 0.513286905457818
+          }
+        }
+      },
+      "voxel": {
+        "group": "terrain",
+        "method": "voxel",
+        "n": 36,
+        "fractions": 4,
+        "cells": 41809,
+        "source_geometry_bytes": 2341304,
+        "candidate_cells": 46656,
+        "active_cells": 41809,
+        "fraction_samples_per_axis": 4,
+        "signed_mass_kg": 53186456054.418304,
+        "observations": 49,
+        "setup_seconds": 0.7745177000761032,
+        "evaluation_seconds": [
+          3.3099420000799,
+          3.225281100254506,
+          3.5824808003380895
+        ],
+        "median_seconds": 3.3099420000799,
+        "min_seconds": 3.225281100254506,
+        "max_seconds": 3.5824808003380895,
+        "baseline_memory": {
+          "peak_rss_mb": 72.073216,
+          "current_rss_mb": 72.073216
+        },
+        "peak_rss_mb": 92.946432,
+        "current_rss_mb": 80.084992,
+        "total_setup_plus_median_seconds": 4.084459700156003,
+        "errors": {
+          "potential_m2_s2": {
+            "relative_l2": 5.76756709020393e-05,
+            "max_absolute": 1.1645022871993593e-06
+          },
+          "gravity_mGal": {
+            "relative_l2": 0.0005677843392713602,
+            "max_absolute": 0.0024427055552693755
+          },
+          "gradient_E": {
+            "relative_l2": 0.006446748424529316,
+            "max_absolute": 1.463540976509691
+          }
+        }
+      }
+    },
+    {
+      "target_gradient_relative_l2": 0.005,
+      "bodyfit": {
+        "group": "terrain",
+        "method": "bodyfit",
+        "order": 5,
+        "cells": 1152,
+        "source_geometry_bytes": 230400,
+        "quadrature_points": 144000,
+        "observations": 49,
+        "setup_seconds": 0.3796954001300037,
+        "evaluation_seconds": [
+          0.7523717996664345,
+          0.6497553000226617,
+          0.6370275998488069
+        ],
+        "median_seconds": 0.6497553000226617,
+        "min_seconds": 0.6370275998488069,
+        "max_seconds": 0.7523717996664345,
+        "baseline_memory": {
+          "peak_rss_mb": 72.044544,
+          "current_rss_mb": 72.044544
+        },
+        "peak_rss_mb": 104.448,
+        "current_rss_mb": 75.501568,
+        "total_setup_plus_median_seconds": 1.0294507001526654,
+        "errors": {
+          "potential_m2_s2": {
+            "relative_l2": 6.150831689853996e-07,
+            "max_absolute": 1.857214544653818e-08
+          },
+          "gravity_mGal": {
+            "relative_l2": 5.110743788500283e-05,
+            "max_absolute": 0.00030198662279823374
+          },
+          "gradient_E": {
+            "relative_l2": 0.002271572258906189,
+            "max_absolute": 0.513286905457818
+          }
+        }
+      },
+      "voxel": {
+        "group": "terrain",
+        "method": "voxel",
+        "n": 48,
+        "fractions": 4,
+        "cells": 98729,
+        "source_geometry_bytes": 5528824,
+        "candidate_cells": 110592,
+        "active_cells": 98729,
+        "fraction_samples_per_axis": 4,
+        "signed_mass_kg": 53187602745.60425,
+        "observations": 49,
+        "setup_seconds": 1.9273971999064088,
+        "evaluation_seconds": [
+          8.462253599893302,
+          8.301718399859965,
+          7.991518100257963
+        ],
+        "median_seconds": 8.301718399859965,
+        "min_seconds": 7.991518100257963,
+        "max_seconds": 8.462253599893302,
+        "baseline_memory": {
+          "peak_rss_mb": 71.839744,
+          "current_rss_mb": 71.839744
+        },
+        "peak_rss_mb": 114.917376,
+        "current_rss_mb": 82.808832,
+        "total_setup_plus_median_seconds": 10.229115599766374,
+        "errors": {
+          "potential_m2_s2": {
+            "relative_l2": 4.067494319331321e-05,
+            "max_absolute": 9.025662800095369e-07
+          },
+          "gravity_mGal": {
+            "relative_l2": 0.00029019389172970874,
+            "max_absolute": 0.001431865562471435
+          },
+          "gradient_E": {
+            "relative_l2": 0.0032128544334239072,
+            "max_absolute": 0.8193823099345785
+          }
+        }
+      }
+    },
+    {
+      "target_gradient_relative_l2": 0.001,
+      "bodyfit": {
+        "group": "terrain",
+        "method": "bodyfit",
+        "order": 7,
+        "cells": 1152,
+        "source_geometry_bytes": 230400,
+        "quadrature_points": 395136,
+        "observations": 49,
+        "setup_seconds": 0.4475338002666831,
+        "evaluation_seconds": [
+          5.193279899656773,
+          5.205613400321454,
+          5.303105299826711
+        ],
+        "median_seconds": 5.205613400321454,
+        "min_seconds": 5.193279899656773,
+        "max_seconds": 5.303105299826711,
+        "baseline_memory": {
+          "peak_rss_mb": 72.044544,
+          "current_rss_mb": 72.044544
+        },
+        "peak_rss_mb": 121.503744,
+        "current_rss_mb": 76.6976,
+        "total_setup_plus_median_seconds": 5.653147200588137,
+        "errors": {
+          "potential_m2_s2": {
+            "relative_l2": 4.099612190580783e-08,
+            "max_absolute": 1.2518003803668742e-09
+          },
+          "gravity_mGal": {
+            "relative_l2": 4.335571580969391e-06,
+            "max_absolute": 2.6919962903271255e-05
+          },
+          "gradient_E": {
+            "relative_l2": 0.0002540992634932933,
+            "max_absolute": 0.05784668201707177
+          }
+        }
+      },
+      "voxel": null
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel"
+  },
+  "protocol": "Fresh serial worker; 1 warm-up + 3 timed calls; one BLAS/OpenMP thread; same 49 terrain receivers and all gravity observables; geometry setup separate; peak RSS is whole-process high-water mark; other machine workloads not controlled. Error-budget choices are best among sampled configurations, not global optima."
+}

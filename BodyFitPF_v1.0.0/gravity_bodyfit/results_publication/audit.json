@@ -1,0 +1,46 @@
+{
+  "all_passed": true,
+  "checks": {
+    "polyhedra_complete": true,
+    "ellipsoid_complete": true,
+    "near_field_complete": true,
+    "noncommuting_material_and_shape_axes": true,
+    "q2_combined_ellipsoid_all_fields_below_0p05_percent": true,
+    "finest_external_quadrature_checked": true,
+    "independent_surface_orders_agree": true,
+    "q1_mesh_convergence": true,
+    "q2_mesh_convergence": true,
+    "q2_improves_q1_at_same_cell_count": true,
+    "polyhedron_all_observables_analytic": true,
+    "independent_ESA_magnetic_reference": true,
+    "near_face_tolerance_unchanged": true,
+    "serial_benchmark_complete": true,
+    "timing_repeats_and_peak_memory": true,
+    "two_shared_error_budgets": true,
+    "dense_terrain_maps_finite": true,
+    "ellipsoid_finite": true,
+    "polyhedra_finite": true,
+    "response_profiles_finite": true,
+    "expanded_response_profile_checks": true,
+    "dense_maps_1681_direct_receivers": true,
+    "dense_maps_gradient_below_0p01_percent": true,
+    "dense_maps_independent_quadrature_check": true,
+    "20_regression_tests": true,
+    "archived_dual_magnetics_regression": true
+  },
+  "archived_dual_comparison": {
+    "potential_A": {
+      "relative_l2": 1.8495576612666372e-16,
+      "max_absolute": 5.684341886080802e-14
+    },
+    "field_nT": {
+      "relative_l2": 2.1367043619951416e-16,
+      "max_absolute": 4.547473508864641e-13
+    },
+    "gradient_nT_m": {
+      "relative_l2": 4.1642473255620965e-16,
+      "max_absolute": 7.105427357601002e-15
+    }
+  },
+  "acceptance_scope": "Exterior, cellwise constant properties, conforming Q1/Q2 geometry; noncommuting linear anisotropy/remanence/demagnetization verified on rotated ellipsoid; fixed polyhedral magnetic geometry checked independently; dense internal demagnetization and near-field cost retained as explicit limitations."
+}
