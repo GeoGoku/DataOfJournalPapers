@@ -1,9 +1,0 @@
-{
-  "gravity_trace_E": 8.526512829121202e-14,
-  "exact_total_field_arrays_match": true,
-  "all_passed": true,
-  "physics_tests_run": 9,
-  "basis": "analytic references, field derivatives, rotation, self interaction, total-field arrays, quadrature convergence",
-  "version": "0.2.0",
-  "date": "2026-11-22"
-}

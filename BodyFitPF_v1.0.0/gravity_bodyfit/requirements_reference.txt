@@ -1,3 +1,0 @@
-# Optional independent implementation used by the full verification campaign.
-# The forward API, archived-result checks and figure regeneration do not need it.
-polyhedral-gravity==3.4.1

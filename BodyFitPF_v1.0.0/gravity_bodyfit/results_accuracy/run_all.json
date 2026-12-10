@@ -1,8 +1,0 @@
-{
-  "complete": true,
-  "seconds": 563.4949651998468,
-  "python": "3.12.14",
-  "numpy": "2.5.5",
-  "platform": "Windows-11-10.0.26200-SP0",
-  "timing_note": "Single process; measured runs, not optimized cross-language performance claims"
-}
